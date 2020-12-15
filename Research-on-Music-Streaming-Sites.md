@@ -1,3 +1,6 @@
+written by:
+
+
 Since the beginning of the digital era, music streaming services have steadily risen as the go-to means of listening to music. These services give people full access to various songs and albums on computers or mobile devices, without having to purchase or download content. Most streaming services, such as Spotify, Apple Music, and Youtube Music, only require an Internet connection and the purchase of a subscription-based plan to be used. Their features include playlists that are specially tailored to a certain mood, genre, activity, or popularity, as well as music suggestions based on user activity; effectively providing people with a more convenient and personalized way of listening to music in comparison to physical singles and albums.
 
 The rise of music streaming services has caused shifts in the music industry, essentially marking them as disruptive technologies. These are innovations that greatly change how consumers and businesses function by displacing previously established systems in an industry; customer demands are altered according to the new technology, and businesses have to adapt in order to retain their customers. In this case, with music streaming services being offered online, the physical CD and album industry is affected the most.
