@@ -1,4 +1,3 @@
-Spotify
-
+## Why Spotify
 
 ## Design Sketches
