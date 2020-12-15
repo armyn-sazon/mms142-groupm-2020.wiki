@@ -30,10 +30,16 @@ Many may argue if albums are truly dying, replaced by the streaming of singles a
 References:
 
 Ellis-Petersen, H. (2014, July 29). Album spins closer towards its final track as a viable format. The Guardian. Retrieved from https://www.theguardian.com/music/2014/jul/29/album-music-format-streaming-playlists-extinction?fbclid=IwAR0ryG8RmtkqayKtV4vXiBKamH3uJAhRsgHTT1HZEtX3Q8UX1wLEz-ryjrs
+
 King, A. (2019, October 4). Are Albums Dying? — 15% of Music Fans Under 25 Have Never Listened to a Full Album. Digital News Music. Retrieved from https://www.digitalmusicnews.com/2019/10/04/are-albums-dying/?fbclid=IwAR0VEOFDgV_23J76jGqpx8nYfV6ZA-7PyP2wHn0eCBkaJHKJzpZjOAKmN-M
+
 Mejía, P. (2019, July 22). The Success Of Streaming Has Been Great For Some, But Is There A Better Way? NPR. Retrieved from https://www.npr.org/2019/07/22/743775196/the-success-of-streaming-has-been-great-for-some-but-is-there-a-better-way
+
 Nikoghosyan, N. (2019, February 25). What streaming does to musical work. Hypotheses. Retrieved from https://wim.hypotheses.org/982
+
 Rouse, M. (2016, December 20). Disruptive technology. WhatIs. Retrieved from https://whatis.techtarget.com/definition/disruptive-technology?amp=1
+
 Slavik, N. (2018, February 12). Is the Album Dying? A DJBooth Debate. DJ Booth. Retrieved from https://djbooth.net/features/2016-11-18-album-dying-debate?fbclid=IwAR3tHjEMkm85NnlP2WKTyIcQXdx5KbN0r76BWqtAKmlIzg_PlPACh_825Tg
+
 Wang, A. X. (2019, January 3). Album Sales Are Dying as Fast as Streaming Services Are Rising. Rolling Stone. Retrieved from https://www.rollingstone.com/pro/news/album-sales-dying-as-fast-as-streaming-services-rising-774563/?fbclid=IwAR39pGP23AB4-b3ugrgl-1UqAKoyuQlA2bO6Ls0o6REhkCSbpDCn7ynTQE0
 
