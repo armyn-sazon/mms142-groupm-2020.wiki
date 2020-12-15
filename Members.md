@@ -1,6 +1,6 @@
 * **Paula Jean Romano**: researcher/writer
 
-* **Naomie Sare**: researcher
+* **Naomie Sare**: researcher/writer
 
 * **Sharina San Jose**: researcher/writer/proofreader
 
