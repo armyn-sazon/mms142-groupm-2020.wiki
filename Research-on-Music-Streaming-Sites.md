@@ -38,7 +38,7 @@ A study in 2017 from Digital Media Finland revealed that the streaming models be
 
 Many may argue if albums are truly dying, replaced by the streaming of singles and playlists, but there’s no denying that music streaming services are dominating in terms of music consumption especially in this digital era. And seeing and experiencing for ourselves its ascent to the top, it is no doubt causing disruption along the way, therefore qualifying it as a disruptive innovation. As said by George Ergatoudis, “the digital revolution is transforming the industry and that is unstoppable, whether we like it is irrelevant.”
 
-References:
+## References
 
 Ellis-Petersen, H. (2014, July 29). Album spins closer towards its final track as a viable format. The Guardian. Retrieved from https://www.theguardian.com/music/2014/jul/29/album-music-format-streaming-playlists-extinction?fbclid=IwAR0ryG8RmtkqayKtV4vXiBKamH3uJAhRsgHTT1HZEtX3Q8UX1wLEz-ryjrs
 
