@@ -1,4 +1,3 @@
-# What Music Will be Like in the Future?
 _Written by: Mikee Erika Tamayo_
 
 Most of us play music to express ourselves and to improve our mood. It indeed aids us in reducing stress, boosting memory, and relieving symptoms of depression. Hence, music streaming can be a lot better than what it is today. 
