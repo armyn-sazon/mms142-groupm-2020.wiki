@@ -1,4 +1,5 @@
-Music in the Year 2035
+# What Music Will be Like in the Future?
+_Written by: Mikee Erika Tamayo_
 
 Most of us play music to express ourselves and to improve our mood. It indeed aids us in reducing stress, boosting memory, and relieving symptoms of depression. Hence, music streaming can be a lot better than what it is today. 
 
@@ -10,5 +11,6 @@ YouNite bead is easy to use. The operating system will turn on once plugged in o
 
 As Spotify is able to create numerous suggested playlists for each user conforming to the previously played soundtracks, then it is possible for the music streaming to be bizarre and more developed in the best possible ways, like using our emotions, conditions, and environment as the variables.
 
-Reference:
+
+### Reference:
 Hu, C. (2019, July 26). Hello, Brave New World! Retrieved December 16, 2020, from https://www.npr.org/2019/07/26/745361267/hello-brave-new-world
