@@ -12,5 +12,3 @@ YouNite bead is easy to use. The operating system will turn on once plugged in o
 As Spotify is able to create numerous suggested playlists for each user conforming to the previously played soundtracks, then it is possible for the music streaming to be bizarre and more developed in the best possible ways, like using our emotions, conditions, and environment as the variables.
 
 
-Reference:
-Hu, C. (2019, July 26). Hello, Brave New World! Retrieved December 16, 2020, from https://www.npr.org/2019/07/26/745361267/hello-brave-new-world
