@@ -1,4 +1,4 @@
-`Written by: Sharina San Jose`
+_Written by: Sharina San Jose_
 
 Streaming digital singles, albums, and playlists is what drives the music industry today. But thanks to technological advancements, a lot of changes and shifts occurred over the years before music streaming services dominated the music industry, which has changed how music is recorded, distributed, and consumed today.
 
