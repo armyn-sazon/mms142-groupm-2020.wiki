@@ -5,3 +5,6 @@
 
 
 ## Design Sketches
+
+## Sitemap
+`made using the miMind app`
