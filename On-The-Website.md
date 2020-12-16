@@ -7,4 +7,5 @@
 ## Design Sketches
 
 ## Sitemap
-`made using the miMind app`
+`made using the miMind app
+![](sitemap.jpg)
