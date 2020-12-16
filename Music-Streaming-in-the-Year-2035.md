@@ -1,6 +1,3 @@
-Music Streaming in the Year 2035
-
-
 Most of us play music to express ourselves and to improve our mood. It indeed aids us in reducing stress, boosting memory, and relieving symptoms of depression. Hence, music streaming can be a lot better than what it is today. 
 
 Smart speakers commonly operate through conversations and sentences. We use our voice to speak what song comes next or any instructions we want to tell. Yet, music streaming's development is perceived as similar to the "Experience Disks" from Black Mirror. Fifteen or twenty years from now, Spotify might be replaced with a first-brain computer interface for music consumption called YouNite beads. It is described as a totally "frictionless," "seamless" media encounter that exceeds the inadequacies of the static device, devising itself right to our minds and perception operates in real-time.
@@ -12,3 +9,6 @@ YouNite bead is easy to use. The operating system will turn on once plugged in o
 As Spotify is able to create numerous suggested playlists for each user conforming to the previously played soundtracks, then it is possible for the music streaming to be bizarre and more developed in the best possible ways, like using our emotions, conditions, and environment as the variables.
 
 
+Reference:
+
+Hu, C. (2019, July 26). Hello, Brave New World! Retrieved December 16, 2020, from https:  www.npr.org 2019 07 26 745361267 hello brave new world
