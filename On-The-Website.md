@@ -8,4 +8,5 @@
 
 ## Sitemap
 `made using the miMind app`
+
 ![](https://github.com/armyn-sazon/mms142-groupm-2020/blob/main/wiki/sitemap.jpg)
