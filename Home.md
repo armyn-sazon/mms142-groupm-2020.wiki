@@ -12,6 +12,6 @@ Welcome to the mms142-groupm-2020 wiki!
 
 * **Pauie Supangco**: web developer
 
-* **Erika Tamayo**: web developer
+* **Erika Tamayo**: researcher/writer
 
 * **Kayce Tampinco**: web developer
