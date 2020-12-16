@@ -1,4 +1,4 @@
-`written by: Sharina San Jose, Paula Jean Romano, Naomie Maxine Sare, Mikee Erika Tamayo`
+_Written by: Sharina San Jose, Paula Jean Romano, Naomie Maxine Sare, Mikee Erika Tamayo_
 
 Since the beginning of the digital era, music streaming services have steadily risen as the go-to means of listening to music. These services give people full access to various songs and albums on computers or mobile devices, without having to purchase or download content. Most streaming services, such as Spotify, Apple Music, and Youtube Music, only require an Internet connection and the purchase of a subscription-based plan to be used. Their features include playlists that are specially tailored to a certain mood, genre, activity, or popularity, as well as music suggestions based on user activity; effectively providing people with a more convenient and personalized way of listening to music in comparison to physical singles and albums.
 
