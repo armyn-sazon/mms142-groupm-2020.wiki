@@ -30,9 +30,7 @@ Some of the artists decide to be independent because they are aware of the profi
 
 A study in 2017 from Digital Media Finland revealed that the streaming models benefit the service by keeping the 30% of the subscriber's fee. The 55 to 60% are being shared by the record labels, producers, and performers. The right holders — which at once includes composers, arrangers, music publishing companies, and lyricists — get 10 to 15%. In other words, artists can only have around 12 to 15% of the fee. Hence, it is indeed a smart decision to be an independent artist as there's no need to share those large portions with others. However, this does not apply to those singers who need help in making their music popular with the help of well-known record labels.
 
-**[Conclusion]**
-
-(Suggestion: Add here the Future of Music section)
+## Conclusion
 
 Many may argue if albums are truly dying, replaced by the streaming of singles and playlists, but there’s no denying that music streaming services are dominating in terms of music consumption especially in this digital era. And seeing and experiencing for ourselves its ascent to the top, it is no doubt causing disruption along the way, therefore qualifying it as a disruptive innovation. As said by George Ergatoudis, “the digital revolution is transforming the industry and that is unstoppable, whether we like it is irrelevant.”
 
